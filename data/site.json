@@ -86,7 +86,7 @@
       "id": "tmc2026",
       "status": "accepted",
       "title": "Turning Human Motion into a Calibration Ruler: Device-Free Calibration for Multi-Radar Networks",
-      "authors": "Zizhou Fan, Hongliu Yang, Jie Xiong, <strong>Youhan Huang</strong>, Xusheng Zhang, Duo Zhang, Wanru Ning, Jiarun Zhou, Junzhe Wang, Zhehui Yin, Daqing Zhang",
+      "authors": "<span class=\"author-blur\">Zizhou Fan</span>, <span class=\"author-blur\">Hongliu Yang</span>, <span class=\"author-blur\">Jie Xiong</span>, <strong>Youhan Huang</strong>, <span class=\"author-blur\">Xusheng Zhang</span>, <span class=\"author-blur\">Duo Zhang</span>, <span class=\"author-blur\">Wanru Ning</span>, <span class=\"author-blur\">Jiarun Zhou</span>, <span class=\"author-blur\">Junzhe Wang</span>, <span class=\"author-blur\">Zhehui Yin</span>, <span class=\"author-blur\">Daqing Zhang</span>",
       "venue": "IEEE Transactions on Mobile Computing",
       "year": 2026,
       "links": {}
@@ -95,7 +95,7 @@
       "id": "sensys2027",
       "status": "accepted",
       "title": "mmGlimpse: Breaking the Bandwidth Barrier for Real-time Human Pose Estimation with Low-cost 24 GHz mmWave Radar",
-      "authors": "Zizhou Fan, Hongliu Yang, Zhehui Yin, Jie Xiong, Duo Zhang, Xusheng Zhang, <strong>Youhan Huang</strong>, Zhiyun Yao, Daqing Zhang",
+      "authors": "<span class=\"author-blur\">Zizhou Fan</span>, <span class=\"author-blur\">Hongliu Yang</span>, <span class=\"author-blur\">Zhehui Yin</span>, <span class=\"author-blur\">Jie Xiong</span>, <span class=\"author-blur\">Duo Zhang</span>, <span class=\"author-blur\">Xusheng Zhang</span>, <strong>Youhan Huang</strong>, <span class=\"author-blur\">Zhiyun Yao</span>, <span class=\"author-blur\">Daqing Zhang</span>",
       "venue": "ACM SenSys 2027",
       "year": 2027,
       "links": {}
@@ -104,10 +104,9 @@
       "id": "icme2026",
       "status": "accepted",
       "title": "Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring",
-      "authors": "<strong>Youhan Huang</strong>*, Jiajun Li*, Yilin Fang*, Shuai Wang, Chuheng Li",
+      "authors": "<strong>Youhan Huang</strong>*, <span class=\"author-blur\">Jiajun Li</span>*, <span class=\"author-blur\">Yilin Fang</span>*, <span class=\"author-blur\">Shuai Wang</span>, <span class=\"author-blur\">Chuheng Li</span>",
       "venue": "IEEE ICME 2026, Oral",
       "year": 2026,
-      "image": "/assets/publications/pub-icme-2026.jpg",
       "links": {
         "paper": "https://arxiv.org/abs/2605.29852"
       }

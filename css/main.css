@@ -707,6 +707,19 @@ html.skip-cover .site {
   color: var(--muted);
 }
 
+.pub-authors strong {
+  color: var(--ink);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.author-blur {
+  display: inline-block;
+  filter: blur(4px);
+  user-select: none;
+  pointer-events: none;
+}
+
 .pub-venue {
   margin: 0 0 0.5rem;
   font-size: 0.9rem;
