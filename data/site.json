@@ -16,7 +16,7 @@
   },
   "profile": {
     "name": "Youhan Huang",
-    "role": "BSc(Eng) Student · Electronic Information Engineering",
+    "role": "B.Eng. Student · Electronic Information Engineering",
     "affiliation": "Beijing University of Posts and Telecommunications",
     "location": "Beijing, China",
     "email": "johanhuang@bupt.edu.cn",
@@ -50,23 +50,23 @@
     },
     {
       "school": "Beijing University of Posts and Telecommunications",
-      "degree": "BSc(Eng) in Electronic Information Engineering",
+      "degree": "B.Eng. in Electronic Information Engineering",
       "period": "Sep 2023 – Jul 2027",
-      "details": []
+      "details": ["Rank ≈1%"]
     }
   ],
   "news": [
     {
       "date": "2026.11",
-      "text": "Paper accepted at IEEE Transactions on Mobile Computing."
+      "text": "TriCal accepted at IEEE Transactions on Mobile Computing."
     },
     {
       "date": "2026.10",
-      "text": "Paper accepted at ACM SenSys 2027."
+      "text": "mmGlimpse accepted at ACM/IEEE SenSys 2027."
     },
     {
       "date": "2026.01",
-      "text": "ICME 2026 Oral Presentation"
+      "text": "Histological scoring paper accepted for oral presentation at IEEE ICME 2026."
     },
     {
       "date": "2025.11",
@@ -89,14 +89,16 @@
       "authors": "<span class=\"author-blur\">Zizhou Fan</span>, <span class=\"author-blur\">Hongliu Yang</span>, <span class=\"author-blur\">Jie Xiong</span>, <strong>Youhan Huang</strong>, <span class=\"author-blur\">Xusheng Zhang</span>, <span class=\"author-blur\">Duo Zhang</span>, <span class=\"author-blur\">Wanru Ning</span>, <span class=\"author-blur\">Jiarun Zhou</span>, <span class=\"author-blur\">Junzhe Wang</span>, <span class=\"author-blur\">Zhehui Yin</span>, <span class=\"author-blur\">Daqing Zhang</span>",
       "venue": "IEEE Transactions on Mobile Computing",
       "year": 2026,
-      "links": {}
+      "links": {
+        "paper": "https://doi.org/10.1109/TMC.2026.3757428"
+      }
     },
     {
       "id": "sensys2027",
       "status": "accepted",
       "title": "mmGlimpse: Breaking the Bandwidth Barrier for Real-time Human Pose Estimation with Low-cost 24 GHz mmWave Radar",
       "authors": "<span class=\"author-blur\">Zizhou Fan</span>, <span class=\"author-blur\">Hongliu Yang</span>, <span class=\"author-blur\">Zhehui Yin</span>, <span class=\"author-blur\">Jie Xiong</span>, <span class=\"author-blur\">Duo Zhang</span>, <span class=\"author-blur\">Xusheng Zhang</span>, <strong>Youhan Huang</strong>, <span class=\"author-blur\">Zhiyun Yao</span>, <span class=\"author-blur\">Daqing Zhang</span>",
-      "venue": "ACM SenSys 2027",
+      "venue": "ACM/IEEE SenSys 2027",
       "year": 2027,
       "links": {}
     },
@@ -105,10 +107,11 @@
       "status": "accepted",
       "title": "Parameter-Efficient Subspace Decoupling ViT for Mitigating Multi-Task Negative Transfer in Histological Scoring",
       "authors": "<strong>Youhan Huang</strong>*, <span class=\"author-blur\">Jiajun Li</span>*, <span class=\"author-blur\">Yilin Fang</span>*, <span class=\"author-blur\">Shuai Wang</span>, <span class=\"author-blur\">Chuheng Li</span>",
-      "venue": "IEEE ICME 2026, Oral",
+      "venue": "IEEE ICME 2026, Oral (co-first author)",
       "year": 2026,
       "links": {
-        "paper": "https://arxiv.org/abs/2605.29852"
+        "paper": "https://doi.org/10.1109/ICME66108.2026.11791938",
+        "arxiv": "https://arxiv.org/abs/2605.29852"
       }
     }
   ],
@@ -123,7 +126,7 @@
       "org": "Peking University · Intelligent Wireless Sensing",
       "role": "Research Intern",
       "period": "2024 – 2026",
-      "summary": "Worked on TriCal, a device-free multi-radar extrinsic calibration method that models walking humans as elliptical cylinders for relative pose recovery (IEEE Transactions on Mobile Computing, accepted). Also built end-to-end pipelines for real-time human pose estimation on low-cost 24 GHz mmWave radars under tight bandwidth constraints."
+      "summary": "Worked on TriCal, a device-free multi-radar extrinsic calibration method that models walking humans as elliptical cylinders for relative pose recovery (IEEE Transactions on Mobile Computing, accepted). Also built end-to-end pipelines for mmGlimpse, enabling real-time human pose estimation on low-cost 24 GHz mmWave radars under tight bandwidth constraints (ACM/IEEE SenSys 2027, accepted)."
     },
     {
       "org": "BUPT · Pattern Recognition & Intelligent Vision Lab",
@@ -133,17 +136,17 @@
     },
     {
       "org": "BUPT · Image Aesthetics Assessment Lab",
-      "role": "Research Intern",
+      "role": "Collaborator",
       "period": "2025 – 2026",
-      "summary": "Supported research that reframes video aesthetics assessment from holistic scoring toward fine-grained spatiotemporal quantification, including baselines, evaluations, and writing."
+      "summary": "Contributed to baselines, the evaluation pipeline, and writing for ST-VAA, which assesses video aesthetics at a fine-grained spatiotemporal level (IEEE TIP, under review)."
     }
   ],
   "intern": [
     {
       "org": "Siemens · DAI R AIX-CN",
-      "role": "Intern",
+      "role": "Research Intern",
       "period": "Jul 2026 – Nov 2026",
-      "summary": "Data & Artificial Intelligence, Research — AI Acceleration & Exploration. Building automatic experiment agents, cleaning industrial datasets, and developing time-series world models for forecasting in industrial scenarios."
+      "summary": "Developed time-series world models for industrial forecasting, built an experiment supervision agent, and contributed to an automated pipeline for sourcing, filtering, and preparing time-series datasets for model training."
     }
   ],
   "projects": [
@@ -202,7 +205,7 @@
       "meta": "BUPT · 2025"
     },
     {
-      "title": "Honor Certificate, Cross-Cultural Communication Forum",
+      "title": "Best Design Team Award, Cross-Cultural Communication Forum",
       "meta": "BUPT · 2024"
     }
   ],
